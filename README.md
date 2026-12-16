@@ -32,4 +32,4 @@ TODO: describe the ONE prompt change, the re-test and whether it helped (honest 
 - Synthetic data only. API key is never committed.
 
 ## Live App Link
-TODO: Streamlit Community Cloud URL. Add `GROQ_API_KEY` under the app's Settings > Secrets.
+https://appuct-catalogue-description-8xsw6iwvuhzw8mchkux3th.streamlit.app/
